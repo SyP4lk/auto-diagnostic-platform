@@ -1,0 +1,21 @@
+AUTODIAG 0.4.0-alpha1
+
+1. Распаковать как НОВЫЙ проект, не копировать поверх 0.3.x:
+   C:\AndroidProjects\AutoDiagnostic-0.4.0-alpha1
+
+2. Android Studio -> File -> Open -> открыть эту папку.
+
+3. Gradle JDK: JBR 21.
+   Android SDK: API 35.
+
+4. Дождаться Gradle Sync.
+
+5. Build -> Generate App Bundles or APKs -> Build APK(s)
+
+или PowerShell из корня проекта:
+   .\gradlew.bat assembleDebug
+
+6. APK:
+   app\build\outputs\apk\debug\app-debug.apk
+
+Подробно: docs\BUILD_APK.md

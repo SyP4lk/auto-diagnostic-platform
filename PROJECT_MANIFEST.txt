@@ -1,0 +1,31 @@
+AutoDiag 0.4.0-alpha1 — Tester / Communication Platform
+
+Application ID: com.syp.autodiagnostic
+versionCode: 8
+versionName: 0.4.0-alpha1
+compileSdk/targetSdk: 35
+minSdk: 26
+
+Core:
+- Kotlin + Jetpack Compose / Material 3
+- simplified tester-first modern UI
+- Bluetooth Classic SPP ELM transport
+- Wi-Fi TCP ELM transport
+- USB Serial ELM transport
+- transport-independent OBD engine
+- Generic OBD-II + DTC + freeze frame + live recording
+- data reliability protections after real Ford Fiesta field logs
+- ELM protocol scanner
+- Vehicle Package foundation
+- built-in generic/Ford/GM C100 package metadata
+- local diagnostic rule engine
+- direct Grok/xAI prototype + connection troubleshooting mode
+- ZIP export with protocol/package/data-quality metadata
+
+Safety:
+- read-oriented alpha
+- no active tests
+- no coding
+- no adaptations
+- no flashing
+- no arbitrary executable driver download

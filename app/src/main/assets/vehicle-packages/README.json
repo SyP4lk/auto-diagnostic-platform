@@ -1,0 +1,6 @@
+{
+  "format": "auto-diagnostic-vehicle-package",
+  "formatVersion": 1,
+  "description": "Future server-delivered packages are declarative data. Executable code from arbitrary internet sources is not loaded.",
+  "exampleFields": ["id", "version", "vehicleMatch", "networks", "ecus", "parameters", "dtc", "safeReadOnlyRoutines"]
+}

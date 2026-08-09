@@ -1,0 +1,12 @@
+{
+  "id": "gm.c100.winstorm-captiva",
+  "version": "0.1.0",
+  "status": "platform-profile",
+  "vehicles": ["Daewoo Winstorm", "Chevrolet Captiva C100"],
+  "networks": [
+    {"id": "hs-can", "required": true},
+    {"id": "ls-gmlan", "required": false, "requiresCompatibleHardware": true}
+  ],
+  "features": ["generic-dtc", "generic-live-data", "ecu-discovery-planning"],
+  "warning": "Manufacturer-specific write operations are not included in this alpha package."
+}

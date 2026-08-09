@@ -1,0 +1,15 @@
+AUTODIAG 0.4.0-alpha1 — БЫСТРАЯ СБОРКА
+
+Не смешивать файлы со старым проектом.
+
+Распаковать:
+C:\AndroidProjects\AutoDiagnostic-0.4.0-alpha1
+
+Открыть папку как отдельный проект в Android Studio.
+Gradle JDK: JBR 21.
+SDK: Android 35.
+
+Build -> Generate App Bundles or APKs -> Build APK(s)
+
+Готовый файл:
+app\build\outputs\apk\debug\app-debug.apk

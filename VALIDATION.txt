@@ -1,0 +1,25 @@
+AutoDiag 0.4.0-alpha1 validation
+
+Validated in delivery environment:
+- source tree checked;
+- XML resources parsed successfully;
+- pure Kotlin diagnostic core compiled successfully with kotlinc;
+- Ford CAN DTC regression: 43 02 00 30 03 01 00 -> P0030 + P0301;
+- CAN ERROR classified as BUS_ERROR at transport/parser level;
+- unsupported PID suppression remains separate from adapter corruption scoring;
+- adapter score regression on stable ELM link remains >= 80;
+- warmed OPEN LOOP local finding regression detected;
+- unknown vehicle falls back to generic.obd2 package;
+- Daewoo Winstorm 2008 2.0 VCDi resolves to gm.c100.winstorm-captiva package;
+- GM C100 package declares HS-CAN and LS-GMLAN requirements;
+- ELM passenger protocol catalog contains CAN, KWP/ISO9141 and J1850 variants;
+- MainActivity Kotlin source passed parser-level syntax scan (Android/Compose symbols unavailable to standalone kotlinc);
+- no active-test/coding/adaptation implementation added.
+
+Not available in delivery environment:
+- Android SDK 35 full assembleDebug;
+- physical Bluetooth/Wi-Fi/USB adapter validation;
+- physical Daewoo Winstorm validation;
+- live xAI API credits/backend research.
+
+Final APK compilation must be performed in Android Studio with Android SDK 35 and JBR 21.
